@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ramanujam Academy</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    color:#333;
+}
+
+/* Navigation */
+nav{
+    background:#0d47a1;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 50px;
+}
+
+nav h2{
+    font-size:30px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav ul li a:hover{
+    color:#ffeb3b;
+}
+
+/* Hero */
+.hero{
+    height:90vh;
+    background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f") center/cover;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:55px;
+}
+
+.hero p{
+    font-size:22px;
+    margin:20px 0;
+}
+
+.hero button{
+    padding:15px 35px;
+    font-size:18px;
+    border:none;
+    background:#ff9800;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.hero button:hover{
+    background:#e68900;
+}
+
+/* Sections */
+section{
+    padding:60px 10%;
+}
+
+section h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#0d47a1;
+}
+
+/* About */
+.about p{
+    text-align:center;
+    font-size:18px;
+    line-height:1.8;
+}
+
+/* Courses */
+.course-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.card{
+    background:white;
+    width:280px;
+    padding:25px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 0 15px rgba(0,0,0,.15);
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    transition:.3s;
+}
+
+.card h3{
+    color:#0d47a1;
+    margin-bottom:15px;
+}
+
+/* Why Us */
+.why{
+    display:flex;
+    justify-content:space-around;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.box{
+    width:250px;
+    background:#0d47a1;
+    color:white;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+}
+
+/* Contact */
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    font-size:18px;
+    margin:10px;
+}
+
+/* Footer */
+footer{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+nav{
+    flex-direction:column;
+}
+
+nav ul{
+    margin-top:10px;
+    flex-direction:column;
+    text-align:center;
+}
+
+nav ul li{
+    margin:10px 0;
+}
+
+.hero h1{
+    font-size:38px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<nav>
+<h2>Ramanujam Academy</h2>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#courses">Courses</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<div class="hero">
+<div>
+<h1>Welcome to Ramanujam Academy</h1>
+<p>Empowering Students for a Bright Future</p>
+<button>Enroll Now</button>
+</div>
+</div>
+
+<section class="about" id="about">
+<h2>About Us</h2>
+
+<p>
+Ramanujam Academy is committed to providing high-quality education
+through experienced teachers, personalized guidance, and a friendly
+learning environment. Our goal is to help every student achieve
+academic excellence and build confidence.
+</p>
+
+</section>
+
+<section id="courses">
+
+<h2>Our Courses</h2>
+
+<div class="course-container">
+
+<div class="card">
+<h3>School Tuition</h3>
+<p>Classes from Grade 6 to Grade 12 for all major subjects.</p>
+</div>
+
+<div class="card">
+<h3>Competitive Exams</h3>
+<p>Preparation for NEET, JEE, CUET, and other entrance exams.</p>
+</div>
+
+<div class="card">
+<h3>Foundation Courses</h3>
+<p>Strong basics in Mathematics, Science, and English.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Why Choose Us?</h2>
+
+<div class="why">
+
+<div class="box">
+<h3>Experienced Faculty</h3>
+<p>Qualified and dedicated teachers.</p>
+</div>
+
+<div class="box">
+<h3>Small Batch Size</h3>
+<p>Personal attention for every student.</p>
+</div>
+
+<div class="box">
+<h3>Regular Tests</h3>
+<p>Weekly assessments and progress reports.</p>
+</div>
+
+<div class="box">
+<h3>Excellent Results</h3>
+<p>Consistent academic success.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="contact" id="contact">
+
+<h2>Contact Us</h2>
+
+<p><b>📍 Address:</b> Karayanchavadi</p>
+
+<p><b>📞 Phone:</b> +91 9941560819</p>
+
+<p><b>📧 Email:</b> ramanujamacademy@gmail.com</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 Ramanujam Academy | All Rights Reserved</p>
+
+</footer>
+
+</body>
+</html>
